@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Culture is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://useculture.io
+Culture provides AI‑enabled access to public social media content across platforms such as TikTok, Instagram, YouTube, Reddit and LinkedIn. Users can retrieve posts, comments, video transcripts, account details and advertising data via simple API calls. The service returns only results, leaving the AI processing to the client. A free tier offers 200 credits with no credit‑card required, while paid plans unlock higher limits and project‑based usage.
+
+**Areas:** Company
+
+## Culture on APIs.io
+
+Everything profiled for Culture is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useculture-io/](https://apis.io/providers/useculture-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [Culture Account API](https://apis.io/apis/useculture-io/useculture-io-account-api/) — The account API from Culture, for account.
+- [Culture Ad libraries API](https://apis.io/apis/useculture-io/useculture-io-ad-libraries-api/) — Paid ads from the public ad libraries of Meta (Facebook and Instagram), TikTok, Google and LinkedIn. Charged like the Data API: for what each call used, and…
+- [Culture Ads API](https://apis.io/apis/useculture-io/useculture-io-ads-api/) — The ads API from Culture, for ads.
+- [Culture Data API](https://apis.io/apis/useculture-io/useculture-io-data-api-api/) — Clean JSON from each app, straight away. Every answer has the same shape: `{data, cursor, charged_usd}`. Each call takes what it used from your API balance,…
+- [Culture Facebook API](https://apis.io/apis/useculture-io/useculture-io-facebook-api/) — The facebook API from Culture, for facebook.
+- [Culture Instagram API](https://apis.io/apis/useculture-io/useculture-io-instagram-api/) — The instagram API from Culture, for instagram.
+- [Culture Jobs API](https://apis.io/apis/useculture-io/useculture-io-jobs-api/) — Work that runs for a while and gives back an answer. It counts towards your plan.
+- [Culture Plan and balance API](https://apis.io/apis/useculture-io/useculture-io-plan-and-balance-api/) — The Plan and balance API from Culture, for plan and balance.
+- [Culture Projects API](https://apis.io/apis/useculture-io/useculture-io-projects-api/) — The projects API from Culture, for projects.
+- [Culture Reddit API](https://apis.io/apis/useculture-io/useculture-io-reddit-api/) — The reddit API from Culture, for reddit.
+- [Culture Saved API](https://apis.io/apis/useculture-io/useculture-io-saved-api/) — The saved API from Culture, for saved.
+- [Culture Shows and reports API](https://apis.io/apis/useculture-io/useculture-io-shows-and-reports-api/) — The Shows and reports API from Culture, for shows and reports.
+- [Culture Snapchat API](https://apis.io/apis/useculture-io/useculture-io-snapchat-api/) — The snapchat API from Culture, for snapchat.
+- [Culture Threads API](https://apis.io/apis/useculture-io/useculture-io-threads-api/) — The threads API from Culture, for threads.
+- [Culture Tiktok API](https://apis.io/apis/useculture-io/useculture-io-tiktok-api/) — The tiktok API from Culture, for tiktok.
+- [Culture Trending API](https://apis.io/apis/useculture-io/useculture-io-trending-api/) — The trending API from Culture, for trending.
+- [Culture YouTube API](https://apis.io/apis/useculture-io/useculture-io-youtube-api/) — The youtube API from Culture, for youtube.
+- [Culture Linked In API](https://apis.io/apis/useculture-io/useculture-io-linked-in-api/) — The Linked In API from Culture, for linked in.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Culture Agentic Access](https://apis.io/agentic-access/useculture-io/useculture-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Estimate](https://apis.io/schemas/useculture-io/useculture-io-estimate/)
+- [PostDetail](https://apis.io/schemas/useculture-io/useculture-io-post-detail/)
+- [Report](https://apis.io/schemas/useculture-io/useculture-io-report/)
+- [SegmentSet](https://apis.io/schemas/useculture-io/useculture-io-segment-set/)
+- [Show](https://apis.io/schemas/useculture-io/useculture-io-show/)
+- [TrendCard](https://apis.io/schemas/useculture-io/useculture-io-trend-card/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Useculture Io Context](https://apis.io/jsonld/useculture-io/useculture-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Culture API Rules](https://apis.io/rules/useculture-io/useculture-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Culture Authentication](https://apis.io/security/useculture-io/useculture-io-authentication/)
+- [Culture Domain Security](https://apis.io/security/useculture-io/useculture-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useculture.io)
+- [Documentation](https://useculture.io/docs)
+- [API reference](https://useculture.io/docs/code)
+- [Blog](https://useculture.io/blog)
+- [Terms of service](https://useculture.io/terms)
+- [Privacy policy](https://useculture.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 46.8** — developing · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 82.1 |
+| Contract quality | 70.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 63.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useculture-io/](https://apis.io/providers/useculture-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Culture: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/useculture-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
