@@ -103,16 +103,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Culture Agentic Access](https://apis.io/agentic-access/useculture-io/useculture-io-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
+- [Ad](https://apis.io/schemas/useculture-io/useculture-io-ad/)
+- [AdAnswer](https://apis.io/schemas/useculture-io/useculture-io-ad-answer/)
+- [AdList](https://apis.io/schemas/useculture-io/useculture-io-ad-list/)
+- [AdTranscript](https://apis.io/schemas/useculture-io/useculture-io-ad-transcript/)
+- [Ads](https://apis.io/schemas/useculture-io/useculture-io-ads/)
+- [Advertiser](https://apis.io/schemas/useculture-io/useculture-io-advertiser/)
+- [AdvertiserList](https://apis.io/schemas/useculture-io/useculture-io-advertiser-list/)
+- [Balance](https://apis.io/schemas/useculture-io/useculture-io-balance/)
+- [Batch](https://apis.io/schemas/useculture-io/useculture-io-batch/)
+- [Comment](https://apis.io/schemas/useculture-io/useculture-io-comment/)
+- [Company](https://apis.io/schemas/useculture-io/useculture-io-company/)
 - [Estimate](https://apis.io/schemas/useculture-io/useculture-io-estimate/)
+- [Event](https://apis.io/schemas/useculture-io/useculture-io-event/)
+- [Group](https://apis.io/schemas/useculture-io/useculture-io-group/)
+- [Job](https://apis.io/schemas/useculture-io/useculture-io-job/)
+- [Limits](https://apis.io/schemas/useculture-io/useculture-io-limits/)
+- [LinkedInCompany](https://apis.io/schemas/useculture-io/useculture-io-linked-in-company/)
+- [Listing](https://apis.io/schemas/useculture-io/useculture-io-listing/)
+- [Live](https://apis.io/schemas/useculture-io/useculture-io-live/)
+- [Person](https://apis.io/schemas/useculture-io/useculture-io-person/)
+- [Post](https://apis.io/schemas/useculture-io/useculture-io-post/)
 - [PostDetail](https://apis.io/schemas/useculture-io/useculture-io-post-detail/)
-- [Report](https://apis.io/schemas/useculture-io/useculture-io-report/)
-- [SegmentSet](https://apis.io/schemas/useculture-io/useculture-io-segment-set/)
-- [Show](https://apis.io/schemas/useculture-io/useculture-io-show/)
-- [TrendCard](https://apis.io/schemas/useculture-io/useculture-io-trend-card/)
+- [Profile](https://apis.io/schemas/useculture-io/useculture-io-profile/)
+- [Reading](https://apis.io/schemas/useculture-io/useculture-io-reading/)
+- [Redditor](https://apis.io/schemas/useculture-io/useculture-io-redditor/)
+- …and 15 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -126,12 +146,13 @@ Spectral rulesets for the provider's contracts.
 
 - [Culture API Rules](https://apis.io/rules/useculture-io/useculture-io-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Culture Authentication](https://apis.io/security/useculture-io/useculture-io-authentication/)
 - [Culture Domain Security](https://apis.io/security/useculture-io/useculture-io-domain-security/)
+- [Culture Vulnerability Disclosure](https://apis.io/security/useculture-io/useculture-io-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -139,32 +160,35 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://useculture.io)
 - [Documentation](https://useculture.io/docs)
-- [API reference](https://useculture.io/docs/code)
+- [API reference](https://useculture.io/docs/calls)
+- [Pricing](https://useculture.io/docs/credits)
+- [Sign up](https://app.useculture.io/signin)
+- [Support](https://useculture.io/contact)
 - [Blog](https://useculture.io/blog)
 - [Terms of service](https://useculture.io/terms)
 - [Privacy policy](https://useculture.io/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 46.8** — developing · rubric 0.43.0 · scored 2026-12-25
+**Kin Score 49.8** — developing · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
 | Discoverability | 82.1 |
-| Contract quality | 70.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 36.5 |
-| Access clarity | 17.0 |
+| Contract quality | 77.0 |
+| Contract governance | 22.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 45.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 63.3** — agent-ready (gated down from agent-native)
+**Agent readiness 58.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
@@ -183,7 +207,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
+| Onboarding Descriptor | yes |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
@@ -196,7 +220,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useculture-io/](https://apis.io/providers/useculture-io/).
 
