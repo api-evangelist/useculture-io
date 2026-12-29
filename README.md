@@ -66,13 +66,13 @@
 
 Culture provides AI‑enabled access to public social media content across platforms such as TikTok, Instagram, YouTube, Reddit and LinkedIn. Users can retrieve posts, comments, video transcripts, account details and advertising data via simple API calls. The service returns only results, leaving the AI processing to the client. A free tier offers 200 credits with no credit‑card required, while paid plans unlock higher limits and project‑based usage.
 
-**Areas:** Company
+**Areas:** Company · AI · Social Media · Data API · Advertising · Analytics
 
 ## Culture on APIs.io
 
 Everything profiled for Culture is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useculture-io/](https://apis.io/providers/useculture-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (19)
 
 - [Culture Account API](https://apis.io/apis/useculture-io/useculture-io-account-api/) — The account API from Culture, for account.
 - [Culture Ad libraries API](https://apis.io/apis/useculture-io/useculture-io-ad-libraries-api/) — Paid ads from the public ad libraries of Meta (Facebook and Instagram), TikTok, Google and LinkedIn. Charged like the Data API: for what each call used, and…
@@ -91,11 +91,18 @@ Everything profiled for Culture is published on APIs.io rather than in this repo
 - [Culture Tiktok API](https://apis.io/apis/useculture-io/useculture-io-tiktok-api/) — The tiktok API from Culture, for tiktok.
 - [Culture Trending API](https://apis.io/apis/useculture-io/useculture-io-trending-api/) — The trending API from Culture, for trending.
 - [Culture YouTube API](https://apis.io/apis/useculture-io/useculture-io-youtube-api/) — The youtube API from Culture, for youtube.
+- [Culture Creator API](https://apis.io/apis/useculture-io/useculture-io-creator-api/) — The creator API from Culture, for creator.
 - [Culture Linked In API](https://apis.io/apis/useculture-io/useculture-io-linked-in-api/) — The Linked In API from Culture, for linked in.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [useculture-io-mcp.yml](https://apis.io/servers/useculture-io/useculture-io-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -154,6 +161,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Culture Domain Security](https://apis.io/security/useculture-io/useculture-io-domain-security/)
 - [Culture Vulnerability Disclosure](https://apis.io/security/useculture-io/useculture-io-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Culture Plans Pricing](https://apis.io/plans/useculture-io/useculture-io-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -170,18 +183,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.8** — developing · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 39.1** — thin · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 82.1 |
-| Contract quality | 77.0 |
+| Contract quality | 74.0 |
 | Contract governance | 22.0 |
-| Operational transparency | 9.5 |
-| Developer ergonomics | 45.9 |
-| Access clarity | 36.2 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 32.0 |
+| Access clarity | 17.0 |
 
-**Agent readiness 58.9** — agent-ready (gated down from agent-native)
+**Agent readiness 56.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,7 +220,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | yes |
+| Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
@@ -220,7 +233,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 33.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useculture-io/](https://apis.io/providers/useculture-io/).
 
