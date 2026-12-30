@@ -183,18 +183,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 39.1** — thin · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 55.6** — strong · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 82.1 |
-| Contract quality | 74.0 |
+| Discoverability | 96.4 |
+| Contract quality | 77.4 |
 | Contract governance | 22.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 32.0 |
-| Access clarity | 17.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 45.9 |
+| Access clarity | 59.1 |
 
-**Agent readiness 56.9** — agent-ready (gated down from agent-native)
+**Agent readiness 58.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -220,7 +220,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
+| Onboarding Descriptor | yes |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
@@ -233,7 +233,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 31.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useculture-io/](https://apis.io/providers/useculture-io/).
 
